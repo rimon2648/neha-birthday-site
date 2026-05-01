@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Neha 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- floating hearts -->
+<div class="hearts"></div>
+
+<div class="container">
+
+  <h1 class="title">Happy Birthday, Neha 🎉</h1>
+
+  <p class="subtitle">I made something small for you 🙂</p>
+
+  <button class="btn" onclick="start()">Open</button>
+
+  <div id="page" class="card hidden fade">
+
+    <h2>Just a few things 🌸</h2>
+
+    <p>✨ You have a really nice calm vibe.</p>
+    <p>✨ Talking to you feels very easy.</p>
+    <p>✨ You seem genuinely kind.</p>
+    <p>✨ And you’re fun to talk to 🙂</p>
+
+    <button class="btn" onclick="next1()">One more thing</button>
+
+  </div>
+
+  <div id="page2" class="card hidden fade">
+
+    <h2>Small note 🎂</h2>
+
+    <p>
+      I haven’t known you for very long,<br>
+      but I’m glad I got to talk to you.
+    </p>
+
+    <p>Hope your birthday is peaceful and happy ✨</p>
+
+    <button class="btn" onclick="next2()">Bonus</button>
+
+  </div>
+
+  <div id="page3" class="card hidden fade">
+
+    <h2>Fun fact 😄</h2>
+
+    <p>CS experiment result:</p>
+
+    <p class="code">
+if (person == "Neha") {<br>
+&nbsp;&nbsp;memory += happiness;<br>
+}
+    </p>
+
+    <p>Output: unexpectedly good 😌</p>
+
+    <button class="btn" onclick="secret()">???</button>
+
+  </div>
+
+  <div id="secret" class="card hidden fade">
+
+    <h2>Secret 🎁</h2>
+
+    <p>
+      If smiles were data packets,<br>
+      you’d be sending a lot today 🙂
+    </p>
+
+    <p class="end">Happy Birthday, Neha 🎉</p>
+
+  </div>
+
+</div>
+
+<!-- optional music -->
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
